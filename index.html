@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="preload" as="image" href="/textures/paper-texture.webp" type="image/webp" fetchpriority="high" crossorigin="anonymous">
+  <link rel="icon" type="image/png" href="/favico.png" />
+  <link rel="apple-touch-icon" href="/favico.png" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#fafafa" />
+
+  <!-- SEO Meta Tags -->
+  <title>Muhammad Shehroze | Event Management Portfolio</title>
+  <meta name="description" content="Interactive hand-drawn portfolio of Muhammad Shehroze, a BS Management Sciences student at IAS, University of the Punjab, focused on event management, leadership and media." />
+  <meta name="author" content="Muhammad Shehroze" />
+  <meta name="keywords"
+    content="Muhammad Shehroze, event management, management sciences, IAS, University of the Punjab, Lahore, leadership, team coordination, photography, videography" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph (Facebook, LinkedIn, WhatsApp) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Muhammad Shehroze | Event Management Portfolio" />
+  <meta property="og:description" content="Interactive hand-drawn portfolio of Muhammad Shehroze, a BS Management Sciences student at IAS, University of the Punjab, focused on event management, leadership and media." />
+  <meta property="og:url" content="/" />
+  <meta property="og:site_name" content="Muhammad Shehroze Portfolio" />
+  <meta property="og:image" content="/og-image.webp" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="en_US" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Muhammad Shehroze | Event Management Portfolio" />
+  <meta name="twitter:description" content="Interactive hand-drawn portfolio of Muhammad Shehroze, a BS Management Sciences student at IAS, University of the Punjab, focused on event management, leadership and media." />
+  <meta name="twitter:image" content="/og-image.webp" />
+
+  <!-- Google Fonts: Hand-drawn + Primary -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Gloria+Hallelujah&family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Preload bazowych tekstur używanych w preloaderze -->
+
+  <style>
+    /* Absolute SEO text hiding - completely accessible to Googlebot, invisible to users */
+    .sr-only-seo {
+      position: absolute !important;
+      width: 1px !important;
+      height: 1px !important;
+      padding: 0 !important;
+      margin: -1px !important;
+      overflow: hidden !important;
+      clip: rect(0, 0, 0, 0) !important;
+      white-space: nowrap !important;
+      border: 0 !important;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- SEO Fallback for WebGL SPAs (2026 Crawl Optimization) -->
+  <div id="seo-content" class="sr-only-seo">
+    <header>
+      <h1>Muhammad Shehroze | Event Management Portfolio</h1>
+      <p>BS Management Sciences student at the Institute of Administrative Sciences (IAS), University of the Punjab, Lahore.</p>
+    </header>
+
+    <nav aria-label="Main Navigation">
+      <ul>
+        <li><a href="/">Home (The Corridor)</a></li>
+        <li><a href="/about">About</a></li>
+        <li><a href="/gallery">Events &amp; Experience</a></li>
+        <li><a href="/studio">Media Studio</a></li>
+        <li><a href="/contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <article id="about-me">
+        <h2>About Muhammad Shehroze</h2>
+        <p>
+          I am Muhammad Shehroze, a BS Management Sciences student at the Institute of Administrative Sciences (IAS),
+          University of the Punjab, Lahore, with a strong passion for event management, leadership, team coordination,
+          media and organizational development.
+        </p>
+        <p>
+          I believe successful management is not just about organizing tasks; it is about bringing people together,
+          managing responsibilities, solving problems, and turning ideas into meaningful experiences. My goal is to
+          grow as an event management and media professional.
+        </p>
+      </article>
+
+      <article id="gallery-projects">
+        <h2>Events and Experience</h2>
+        <ul>
+          <li><strong>IAS International SANPA Conference:</strong> contributed to organising the conference.</li>
+          <li><strong>TEDx University of the Punjab:</strong> contributed to organising the event.</li>
+          <li><strong>National-Level Media Fest:</strong> contributed to organising the festival.</li>
+          <li><strong>Departmental events:</strong> helped organise and served as photographer.</li>
+          <li><strong>Lahore Electric Supply Company (LESCO) internship:</strong> practical exposure to organizational operations, customer services and management practices.</li>
+        </ul>
+      </article>
+
+      <article id="media-studio">
+        <h2>Media Work</h2>
+        <p>
+          Alongside management, I have experience in photography and videography. I served as a photographer for
+          departmental events and managed my department's social media page. I am also actively involved in
+          volunteering and community engagement.
+        </p>
+      </article>
+
+      <article id="contact-room">
+        <h2>Contact</h2>
+        <p>Open the Contact room in the interactive portfolio to send a message or find my social profiles.</p>
+      </article>
+    </main>
+  </div>
+
+  <!-- Noscript strict fallback -->
+  <noscript>
+    Please enable JavaScript to experience the interactive portfolio of Muhammad Shehroze.
+  </noscript>
+
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+
+</html>
